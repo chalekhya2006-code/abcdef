@@ -1,0 +1,87 @@
+body {
+  font-family: 'Segoe UI';
+  margin: 0;
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  background: #1f1f2e;
+  color: white;
+  padding: 15px;
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* INPUT */
+input {
+  display: block;
+  padding: 10px;
+  margin: 10px 0;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* BUTTON */
+button {
+  background: linear-gradient(to right, #0072ff, #00c6ff);
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #0072ff;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  text-align: center;
+  padding: 10px;
+}
+
+/* LOGIN BOX */
+.center-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+
+/* LIVE CARD */
+.live-card {
+  background: #f1f1f1;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+}

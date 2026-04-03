@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🏏 Sports Integrity Dashboard</h1>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Upload Media</h2>
+    <input type="file" id="file">
+    <button onclick="upload()">Upload</button>
+  </div>
+
+  <div class="card">
+    <h2>📊 Results</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Media</th>
+          <th>Result</th>
+          <th>Confidence</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="results"></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>🏏 Live Matches</h2>
+    <div id="live"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
